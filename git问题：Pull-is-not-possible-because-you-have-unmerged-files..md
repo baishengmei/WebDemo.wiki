@@ -20,6 +20,9 @@
 
 > A    Applications/LocalezeImporter/com/tripadvisor/feeds/SingleMenuLocalezeMatcher.java
 > A    Applications/LocalezeImporter/com/tripadvisor/feeds/TypeCategory.java
+> Pull is not possible because you have unmerged files.
+> Please, fix them up in the work tree, and then use 'git add/rm <file>'
+> as appropriate to mark resolution, or use 'git commit -a'.
 > ```
 ##### 通过git status你会发现下面古怪的事情：  
 > ```
