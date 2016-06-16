@@ -23,8 +23,9 @@
 > `Pull is not possible because you have unmerged files.`
 > `Please, fix them up in the work tree, and then use 'git add/rm <file>'`
 > `as appropriate to mark resolution, or use 'git commit -a'.`
-##### 通过git status你会发现下面古怪的事情：
-> ```zhonghua@pts/ttys000 $ git status
+##### 通过git status你会发现下面古怪的事情：  
+> ```
+> zhonghua@pts/ttys000 $ git status
 > # On branch sns
 > # Your branch and 'snsconnect/sns' have diverged,
 > # and have 1 and 52 different commit(s) each, respectively.
