@@ -1,3 +1,4 @@
+（HY解决办法）
 ##### 方法一:
 1. git stash把本地的修改缓存到stash；
 1. 执行git pull，git pop stash
