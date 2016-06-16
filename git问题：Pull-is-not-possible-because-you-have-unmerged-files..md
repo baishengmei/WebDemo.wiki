@@ -8,22 +8,18 @@
 ##### 在git pull的过程中，如果有冲突，那么除了冲突的文件之外，其它的文件都会做为staged区的文件保存起来。
 ##### 重现：
 > ```
-> `$ git pull`
+> $ git pull
 
-> `A    Applications/Commerce/BookingAnalysis.java`
-> `A    Applications/Commerce/ClickSummaryFormatter.java`
-> `M    Applications/CommerceForecasting/forecast/Forecast.java`
-> `A    Applications/CommerceForecasting/forecast/ForecastCurveProviderCategory.java`
-> `M    Applications/CommerceForecasting/forecast/ForecastProvider.java`
-> `M    Applications/CommerceForecasting/forecast/InputPropertyItem.java`
-> `......`
+> A    Applications/Commerce/BookingAnalysis.java
+> A    Applications/Commerce/ClickSummaryFormatter.java
+> M    Applications/CommerceForecasting/forecast/Forecast.java
+> A    Applications/CommerceForecasting/forecast/ForecastCurveProviderCategory.java
+> M    Applications/CommerceForecasting/forecast/ForecastProvider.java
+> M    Applications/CommerceForecasting/forecast/InputPropertyItem.java
+> ......
 
-> `A    Applications/LocalezeImporter/com/tripadvisor/feeds/SingleMenuLocalezeMatcher.java`
-> `A    Applications/LocalezeImporter/com/tripadvisor/feeds/TypeCategory.java`
-
-> `Pull is not possible because you have unmerged files.`
-> `Please, fix them up in the work tree, and then use 'git add/rm <file>'`
-> `as appropriate to mark resolution, or use 'git commit -a'.`
+> A    Applications/LocalezeImporter/com/tripadvisor/feeds/SingleMenuLocalezeMatcher.java
+> A    Applications/LocalezeImporter/com/tripadvisor/feeds/TypeCategory.java
 > ```
 ##### 通过git status你会发现下面古怪的事情：  
 > ```
