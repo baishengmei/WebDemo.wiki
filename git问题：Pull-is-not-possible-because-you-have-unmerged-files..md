@@ -4,6 +4,7 @@
 
 ##### 注意：  
 > git merge会形成MERGE-HEAD(FETCH-HEAD) 。git push会形成HEAD这样的引用。HEAD代表本地最近成功push后形成的引用。  
+  
 ===============  
 
 ##### 在git pull的过程中，如果有冲突，那么除了冲突的文件之外，其它的文件都会做为staged区的文件保存起来。
