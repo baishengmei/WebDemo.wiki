@@ -24,32 +24,33 @@
 > `Please, fix them up in the work tree, and then use 'git add/rm <file>'`
 > `as appropriate to mark resolution, or use 'git commit -a'.`
 ##### 通过git status你会发现下面古怪的事情：
-> `zhonghua@pts/ttys000 $ git status`
-> `# On branch sns`
-> `# Your branch and 'snsconnect/sns' have diverged,`
-> `# and have 1 and 52 different commit(s) each, respectively.`
-> `#`
-> `# Changes to be committed:`
-> `#`
-> `#    new file:   src/config/features_daodao.ini`
-> `#    new file:   src/config/services.xml`
-> `#    new file:   src/config/svnroot/hooks/mailer.conf`
-> `#    new file:   src/config/svnroot/hooks/mailer.py`
-> `#    new file:   src/config/svnroot/hooks/post-commit`
-> `#    new file:   src/config/svnroot/hooks/pre-commit`
-> `#    new file:   src/config/svnroot/hooks/prerelease_notifications.py`
-> `#    new file:   src/config/svnroot/hooks/run_checks.py`
-> `…….`
+> ''' zhonghua@pts/ttys000 $ git status
+# On branch sns
+# Your branch and 'snsconnect/sns' have diverged,
+# and have 1 and 52 different commit(s) each, respectively.
+#
+# Changes to be committed:
+#
+#    new file:   src/config/features_daodao.ini
+#    new file:   src/config/services.xml
+#    new file:   src/config/svnroot/hooks/mailer.conf
+#    new file:   src/config/svnroot/hooks/mailer.py
+#    new file:   src/config/svnroot/hooks/post-commit
+#    new file:   src/config/svnroot/hooks/pre-commit
+#    new file:   src/config/svnroot/hooks/prerelease_notifications.py
+#    new file:   src/config/svnroot/hooks/run_checks.py
+…….
 
-> `# Untracked files:`
-> `#   (use "git add <file>..." to include in what will be committed)`
-> `#`
-> `#    _build/`
-> `#    css/combined/`
-> `#    css/gen/`
-> `#    daodao-site.patch`
-> `#    daodao-site.patch1`
-> `#    js/combined/`
-> `#    js/gen/`
-> `#    lib/weibo/`
-> `#    src/bin/`
+# Untracked files:
+#   (use "git add <file>..." to include in what will be committed)
+#
+#    _build/
+#    css/combined/
+#    css/gen/
+#    daodao-site.patch
+#    daodao-site.patch1
+#    js/combined/
+#    js/gen/
+#    lib/weibo/
+#    src/bin/
+ '''
