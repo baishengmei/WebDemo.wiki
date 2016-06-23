@@ -1,4 +1,4 @@
-> ```
+
 > ##### git stash 可用来暂存当前正在进行的工作， 比如想pull 最新代码， 又不想加新commit， 或者另外一种情况，为了fix 一个紧急的bug,  ##### 先stash, 使返回到自己上一个commit, 改完bug之后再stash pop, 继续原来的工作。
 > **基础命令：**
 > $git stash
@@ -6,7 +6,7 @@
 > $git stash pop
 > ```
 ===========
-> ```
+
 > **进阶：**
 > Git stash save "work in progress for foo feature"
 > 当你多次使用’git stash’命令后，你的栈里将充满了未提交的代码，这时候你会对将哪个版本应用回来有些困惑，
